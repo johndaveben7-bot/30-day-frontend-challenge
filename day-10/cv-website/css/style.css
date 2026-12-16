@@ -1,0 +1,39 @@
+/* DAY 10 - INTRODUCTION TO CSS */
+
+/* Element selector */
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    color: #444;
+    line-height: 1.6;
+}
+
+a {
+    color: #087bce;
+}
+
+/* Group selector */
+h1, h2, h3 {
+    color: #0b2a6b;
+}
+
+/* Class selector */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+/* ID selector */
+#main-title {
+    text-transform: uppercase;
+}
+
+/* Descendant selector */
+nav a {
+    text-decoration: none;
+    margin-right: 12px;
+}
