@@ -1,0 +1,56 @@
+/* DAY 11 - CASCADE, INHERITANCE AND SPECIFICITY */
+
+/* Experiment 1: Three competing selectors */
+
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+/* Experiment 2: Two class rules */
+
+.heading {
+    color: purple;
+}
+
+.heading {
+    color: teal;
+}
+
+/* General page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    border: 2px solid black;
+}
+
+.box {
+    background-color: #f4f7fb;
+    padding: 20px;
+}
+
+section {
+    margin: 20px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Specificity scores of five selectors */
+
+/*
+h1       = 0,0,0,1
+.heading = 0,0,1,0
+#title   = 0,1,0,0
+.box h1  = 0,0,1,1
+body p   = 0,0,0,2
+*/
