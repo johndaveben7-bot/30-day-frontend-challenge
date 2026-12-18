@@ -1,0 +1,90 @@
+/* DAY 12 - COLORS, FONTS, TEXT AND BACKGROUNDS */
+
+/* Main page styling */
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1A1A1A;
+    background-color: #F2F5FA;
+    margin: 0;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    color: #173B70;
+    font-weight: 700;
+}
+
+/* Main heading */
+#main-title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Paragraphs */
+p {
+    color: rgb(26, 26, 26);
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav a {
+    color: #173B70;
+    text-decoration: none;
+    margin-right: 12px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: hsl(42, 64%, 55%);
+}
+
+/* Content cards */
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* Hero section */
+.hero {
+    background-color: #173B70;
+    background-image: linear-gradient(
+        rgba(23, 59, 112, 0.85),
+        rgba(23, 59, 112, 0.85)
+    ), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1,
+.hero p {
+    color: #FFFFFF;
+}
+
+/* Other sections */
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #FFFFFF;
+}
+
+/* Footer */
+footer {
+    background-color: #173B70;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: #FFFFFF;
+}
