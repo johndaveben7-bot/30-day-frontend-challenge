@@ -1,0 +1,98 @@
+/* DAY 13 - BOX MODEL AND DISPLAY */
+
+/* Apply border-box sizing to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header,
+footer {
+    background-color: #173b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1,
+footer p {
+    color: white;
+}
+
+/* Profile section */
+.profile-section {
+    padding: 20px;
+}
+
+/* Profile card */
+.card {
+    width: 320px;
+    margin: 40px auto;
+    padding: 24px;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+}
+
+/* Profile image */
+.card img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+/* Display section */
+.display-section {
+    margin: 20px;
+    padding: 24px;
+    background-color: white;
+}
+
+/* Inline links */
+.inline-links a {
+    display: inline;
+    color: #173b70;
+}
+
+/* Inline-block links */
+.inline-block-links a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    background-color: #d6a642;
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+/* Block links */
+.block-links a {
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #e5edf7;
+    color: #173b70;
+    text-decoration: none;
+}
+
+/* Hide an element */
+.hidden-element {
+    display: none;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+}
