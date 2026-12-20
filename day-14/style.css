@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #0b2a6b;
+    color: white;
+    padding: 15px 25px;
+}
+
+.navbar h2 {
+    margin: 0 0 10px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+}
+
+.navbar nav a:hover {
+    color: #d6a642;
+}
+
+.section {
+    min-height: 450px;
+    padding: 40px 25px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.practice-box {
+    width: 180px;
+    padding: 15px;
+    margin: 15px;
+    background-color: #d6a642;
+    border: 1px solid #173b70;
+}
+
+.static-box {
+    position: static;
+}
+
+.relative-box {
+    position: relative;
+    top: 15px;
+    left: 25px;
+    background-color: #b9d7f5;
+}
+
+.card {
+    position: relative;
+    width: 300px;
+    padding: 30px 20px;
+    margin: 30px 0;
+    background-color: #eaf0f8;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 12px;
+    background-color: #d6a642;
+    color: #173b70;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.overlap-container {
+    position: relative;
+    height: 160px;
+}
+
+.overlap-box {
+    position: absolute;
+    width: 150px;
+    height: 100px;
+    padding: 15px;
+    color: white;
+}
+
+.box-one {
+    top: 10px;
+    left: 10px;
+    z-index: 1;
+    background-color: #173b70;
+}
+
+.box-two {
+    top: 45px;
+    left: 70px;
+    z-index: 2;
+    background-color: #b8860b;
+}
+
+.extra-section {
+    min-height: 500px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #173b70;
+    color: white;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    background-color: #0b2a6b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    z-index: 200;
+}
