@@ -1,0 +1,184 @@
+/* DAY 15 - CSS FLEXBOX */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F2F5FA;
+    color: #1A1A1A;
+    line-height: 1.6;
+}
+
+/* FLEXBOX NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #173B70;
+    color: white;
+    padding: 15px 30px;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #D6A642;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    padding: 30px;
+    text-align: center;
+    background-color: #DCE7F5;
+}
+
+.hero h1 {
+    color: #173B70;
+    font-size: 2.5rem;
+}
+
+/* PRACTICE SECTION */
+.practice,
+.services-section {
+    margin: 25px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.practice h2,
+.services-section h2 {
+    color: #173B70;
+}
+
+/* FLEX CONTAINER */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    min-height: 130px;
+    background-color: #F2F5FA;
+    border: 1px solid #C5D0E3;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* FOUR COLORED BOXES */
+.box {
+    padding: 15px;
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    flex: 0 1 100px;
+}
+
+.box-one {
+    background-color: #173B70;
+}
+
+.box-two {
+    background-color: #D6A642;
+}
+
+.box-three {
+    background-color: #287A61;
+}
+
+.box-four {
+    background-color: #9B4D96;
+}
+
+/* JUSTIFY CONTENT CENTER */
+.center-container {
+    justify-content: center;
+}
+
+/* FLEX DIRECTION COLUMN */
+.column-container {
+    flex-direction: column;
+    align-items: center;
+}
+
+/* THREE SERVICE CARDS */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    padding: 25px;
+    background-color: #F2F5FA;
+    border: 1px solid #C5D0E3;
+    border-radius: 10px;
+}
+
+.service-card h3 {
+    color: #173B70;
+}
+
+/* FOOTER */
+footer {
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .practice,
+    .services-section {
+        margin: 12px;
+        padding: 15px;
+    }
+}
