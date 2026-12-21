@@ -1,6 +1,14 @@
-/* DAY 12 - COLORS, FONTS, TEXT AND BACKGROUNDS */
+/* DAY 15 - FLEXBOX */
 
-/* Main page styling */
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: "Roboto", sans-serif;
     font-size: 1rem;
@@ -17,7 +25,6 @@ h1, h2, h3 {
     font-weight: 700;
 }
 
-/* Main heading */
 #main-title {
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -25,43 +32,61 @@ h1, h2, h3 {
     font-size: 2rem;
 }
 
-/* Paragraphs */
 p {
     color: rgb(26, 26, 26);
     line-height: 1.6;
 }
 
-/* Navigation */
-nav a {
-    color: #173B70;
+/* Flexbox navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #0B2A6B;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+.nav-brand {
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
     text-decoration: none;
-    margin-right: 12px;
+    font-size: 1.1rem;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #FFFFFF;
+    text-decoration: none;
     font-weight: 600;
 }
 
-nav a:hover {
-    color: hsl(42, 64%, 55%);
-}
-
-/* Content cards */
-.card {
-    background-color: #FFFFFF;
-    padding: 20px;
-    margin: 15px 0;
-    border-radius: 8px;
+.navbar a:hover {
+    color: #D6A642;
 }
 
 /* Hero section */
 .hero {
     background-color: #173B70;
-    background-image: linear-gradient(
-        rgba(23, 59, 112, 0.85),
-        rgba(23, 59, 112, 0.85)
-    ), url("../images/hero.jpg");
+    background-image:
+        linear-gradient(rgba(23, 59, 112, .85), rgba(23, 59, 112, .85)),
+        url("../images/hero.jpg");
     background-size: cover;
     background-position: center;
     color: #FFFFFF;
-    padding: 60px 20px;
+    padding: 30px 20px 60px;
     text-align: center;
 }
 
@@ -70,11 +95,39 @@ nav a:hover {
     color: #FFFFFF;
 }
 
-/* Other sections */
+/* Content sections */
+.card {
+    position: relative;
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
 section {
     margin: 20px;
     padding: 20px;
     background-color: #FFFFFF;
+    border-radius: 8px;
+}
+
+/* Flexbox learning cards */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    background-color: #F2F5FA;
+    border: 1px solid #C5D0E3;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.service-card h3 {
+    margin-top: 0;
 }
 
 /* Footer */
@@ -87,4 +140,44 @@ footer {
 
 footer p {
     color: #FFFFFF;
+}
+
+footer a {
+    color: #FFFFFF;
+}
+
+/* Day 14 - Fixed back-to-top button */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 200;
+    background-color: #D6A642;
+    color: #173B70;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 20px 12px 40px;
+    }
+
+    video {
+        max-width: 100%;
+        height: auto;
+    }
 }
