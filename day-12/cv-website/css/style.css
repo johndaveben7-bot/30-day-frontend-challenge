@@ -81,8 +81,11 @@ p {
 .hero {
     background-color: #173B70;
     background-image:
-        linear-gradient(rgba(23, 59, 112, .85), rgba(23, 59, 112, .85)),
-        url("../images/hero.jpg");
+        linear-gradient(
+            rgba(23, 59, 112, .75),
+            rgba(23, 59, 112, .75)
+        ),
+        url("../images/gallery/photo-1.jpg");
     background-size: cover;
     background-position: center;
     color: #FFFFFF;
@@ -179,5 +182,32 @@ footer a {
     video {
         max-width: 100%;
         height: auto;
+    }
+}
+
+/* DAY 16 - CSS GRID PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}
+
+/* Responsive featured image */
+@media (max-width: 600px) {
+    .gallery .featured {
+        grid-column: span 1;
     }
 }
