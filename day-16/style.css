@@ -1,0 +1,139 @@
+/* DAY 16 - CSS GRID */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F2F5FA;
+    color: #1A1A1A;
+    line-height: 1.6;
+}
+
+.site-header {
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.site-header h1,
+.site-header p {
+    color: white;
+}
+
+.main-content {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #173B70;
+}
+
+/* RESPONSIVE PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Featured image spans two columns */
+.gallery .featured {
+    grid-column: span 2;
+}
+
+/* Responsive grid */
+@media (max-width: 750px) {
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery .featured {
+        grid-column: span 1;
+    }
+}
+
+/* GRID TEMPLATE AREAS */
+
+.grid-layout-section {
+    margin-top: 50px;
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+        "header header"
+        "main aside"
+        "footer footer";
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.layout-header {
+    grid-area: header;
+    background-color: #173B70;
+    color: white;
+    padding: 20px;
+}
+
+.layout-main {
+    grid-area: main;
+    background-color: white;
+    padding: 20px;
+}
+
+.layout-sidebar {
+    grid-area: aside;
+    background-color: #D6A642;
+    padding: 20px;
+}
+
+.layout-footer {
+    grid-area: footer;
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.layout-header h3,
+.layout-header p,
+.layout-footer p {
+    color: white;
+}
+
+.site-footer {
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile page layout */
+@media (max-width: 600px) {
+    .page-layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "main"
+            "aside"
+            "footer";
+    }
+}
