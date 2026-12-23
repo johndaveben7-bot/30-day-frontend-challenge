@@ -1,0 +1,191 @@
+/* DAY 17 - RESPONSIVE DESIGN */
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F2F5FA;
+    color: #1A1A1A;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* FLUID IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* HEADER */
+
+.site-header {
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.site-header h1,
+.site-header p {
+    color: white;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: 1rem;
+}
+
+h2 {
+    color: #173B70;
+}
+
+/* RESPONSIVE PHOTO GALLERY */
+/* Phone first: one column */
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Featured image */
+
+.gallery .featured {
+    grid-column: span 1;
+}
+
+/* GRID TEMPLATE AREAS */
+
+.grid-layout-section {
+    margin-top: 3rem;
+}
+
+/* Phone first: stacked layout */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "main"
+        "aside"
+        "footer";
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.layout-header {
+    grid-area: header;
+    background-color: #173B70;
+    color: white;
+    padding: 1.25rem;
+}
+
+.layout-main {
+    grid-area: main;
+    background-color: white;
+    padding: 1.25rem;
+}
+
+.layout-sidebar {
+    grid-area: aside;
+    background-color: #D6A642;
+    padding: 1.25rem;
+}
+
+.layout-footer {
+    grid-area: footer;
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+.layout-header h3,
+.layout-header p,
+.layout-footer p {
+    color: white;
+}
+
+/* SITE FOOTER */
+
+.site-footer {
+    background-color: #173B70;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* TABLET: 768px AND ABOVE */
+
+@media (min-width: 768px) {
+
+    .main-content {
+        padding: 1.5rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery .featured {
+        grid-column: span 2;
+    }
+
+    .page-layout {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas:
+            "header header"
+            "main aside"
+            "footer footer";
+    }
+}
+
+/* DESKTOP: 1024px AND ABOVE */
+
+@media (min-width: 1024px) {
+
+    .main-content {
+        margin: 2rem auto;
+        padding: 1.5rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery .featured {
+        grid-column: span 2;
+    }
+
+    .site-header {
+        padding: 2.5rem 1.5rem;
+    }
+
+    body {
+        font-size: 1.05rem;
+    }
+}
