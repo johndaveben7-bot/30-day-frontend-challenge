@@ -1,0 +1,319 @@
+/* DAY 18 - HOVER, TRANSITIONS AND CSS VARIABLES */
+
+/* CSS VARIABLES */
+
+:root {
+    --primary: #173B70;
+    --primary-dark: #0B2A6B;
+    --accent: #D6A642;
+    --text: #1A1A1A;
+    --background: #F2F5FA;
+    --white: #FFFFFF;
+    --border: #C5D0E3;
+
+    --heading-font: "Poppins", sans-serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--background);
+    margin: 0;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    color: var(--primary);
+    font-weight: 700;
+}
+
+#main-title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+p {
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* FLEXBOX NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--primary-dark);
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+.nav-brand {
+    color: var(--white);
+    font-family: var(--heading-font);
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--accent);
+}
+
+.navbar a:focus-visible,
+.nav-brand:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background-color: var(--primary);
+    background-image:
+        linear-gradient(
+            rgba(23, 59, 112, .75),
+            rgba(23, 59, 112, .75)
+        ),
+        url("../images/gallery/photo-1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 30px 20px 60px;
+    text-align: center;
+}
+
+.hero h1,
+.hero p {
+    color: var(--white);
+}
+
+/* CONTENT SECTIONS */
+
+.card {
+    position: relative;
+    background-color: var(--white);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: var(--white);
+    border-radius: 8px;
+}
+
+/* FLEXBOX LEARNING CARDS */
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+    margin-top: 0;
+}
+
+/* BUTTONS AND LINKS */
+
+.btn,
+button,
+input[type="submit"] {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: var(--body-font);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn:focus-visible,
+button:focus-visible,
+input[type="submit"]:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.btn:active,
+button:active,
+input[type="submit"]:active {
+    transform: translateY(0);
+    background-color: var(--primary-dark);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: var(--white);
+}
+
+footer a {
+    color: var(--white);
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+/* DAY 14 - FIXED BACK-TO-TOP BUTTON */
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 200;
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.back-to-top:active {
+    transform: translateY(0);
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 20px 12px 40px;
+    }
+
+    video {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* DAY 16 - CSS GRID PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}
+
+/* RESPONSIVE FEATURED IMAGE */
+
+@media (max-width: 600px) {
+    .gallery .featured {
+        grid-column: span 1;
+    }
+}
