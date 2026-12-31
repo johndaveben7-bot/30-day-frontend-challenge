@@ -1,0 +1,142 @@
+:root {
+    --primary: #173B70;
+    --accent: #D6A642;
+    --background: #F2F5FA;
+    --text: #1A1A1A;
+    --white: #FFFFFF;
+    --success: #16803C;
+    --error: #D62828;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 650px;
+    margin: 35px auto;
+}
+
+.card {
+    background: var(--white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+.count-display {
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--primary);
+    margin: 15px 0;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #0B2A6B;
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B8C2D1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#greeting {
+    margin-top: 15px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+#signup-form button {
+    margin-top: 18px;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.success {
+    color: var(--success);
+}
+
+.error {
+    color: var(--error);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555555;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 18px;
+    }
+
+    .button-group button {
+        flex: 1;
+    }
+}
