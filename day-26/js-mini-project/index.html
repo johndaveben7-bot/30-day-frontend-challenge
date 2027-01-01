@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="My Daily Tasks - An interactive JavaScript to-do list">
+
+    <title>My Daily Tasks | JavaScript Mini Project</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <p class="eyebrow">JAVASCRIPT MINI PROJECT</p>
+
+            <h1>My Daily Tasks</h1>
+
+            <p class="header-description">
+
+                Organise your day, one task at a time.
+
+            </p>
+
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <section class="task-card">
+
+            <div class="card-heading">
+
+                <div>
+
+                    <h2>My Task List</h2>
+
+                    <p>Add and manage your daily activities.</p>
+
+                </div>
+
+                <div class="task-summary">
+
+                    <span id="remaining-count">0</span>
+
+                    <small>remaining</small>
+
+                </div>
+
+            </div>
+
+            <!-- Task form -->
+
+            <form id="task-form">
+
+                <label for="task-input">What do you need to do?</label>
+
+                <div class="input-group">
+
+                    <input
+
+                        type="text"
+
+                        id="task-input"
+
+                        name="task"
+
+                        placeholder="e.g. Practise JavaScript"
+
+                        autocomplete="off"
+
+                    >
+
+                    <button type="submit" id="add-task-button">
+
+                        Add Task
+
+                    </button>
+
+                </div>
+
+                <p id="form-message" class="form-message" aria-live="polite"></p>
+
+            </form>
+
+            <!-- Task list -->
+
+            <div class="list-heading">
+
+                <h3>Your Activities</h3>
+
+                <span id="total-count">0 tasks</span>
+
+            </div>
+
+            <ul id="task-list" aria-live="polite">
+
+                <li class="empty-state">No tasks yet. Add your first task!</li>
+
+            </ul>
+
+            <div class="list-footer">
+
+                <p id="completed-count">0 completed</p>
+
+                <button type="button" id="clear-completed" class="clear-button">
+
+                    Clear Completed
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <p class="page-note">
+
+            Small steps every day lead to big results.
+
+        </p>
+
+    </main>
+
+    <footer>
+
+        <p>© 2027 David John | JavaScript Mini Project</p>
+
+    </footer>
+
+</body>
+
+</html>
